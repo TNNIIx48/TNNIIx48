@@ -2,12 +2,12 @@
 ![รูปของผม](Me.jpg)
 ## 🙋‍♂️ About Me
  
- - 👤 ชื่อ  Saheedan Todtan 
- - 🎂 อายุ  21 ปี 
- - 🚹 เพศ  ชาย 
- - 🎓 คณะ/สาขา  Computer Science 
- - 🏫 มหาวิทยาลัย  Kasetsart University Sriracha Campus 
- - 🌿 รุ่น  KU84 
+ - 👤 Name : Saheedan Todtan 
+ - 🎂 Age : 21 y 
+ - 🚹 Gender : Male 
+ - 🎓 Study on Computer Science 
+ - 🏫 Kasetsart University Sriracha Campus 
+ - 🌿 Gen KU84 
 
 
 <!--
