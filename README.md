@@ -5,7 +5,7 @@
  - 👤 Name : Saheedan Todtan 
  - 🎂 Age : 21 y 
  - 🚹 Gender : Male 
- - 🎓 Study on Computer Science 
+ - 🎓 Computer Science Student 
  - 🏫 Kasetsart University Sriracha Campus 
  - 🌿 Gen KU84 
 
