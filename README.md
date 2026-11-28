@@ -1,4 +1,6 @@
-## Hi there 👋
+![รูปของผม](image0468.png)
+## Saheedan Todtan 👋
+
 
 <!--
 **TNNIIx48/TNNIIx48** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
