@@ -57,7 +57,7 @@
 | **Gemini** (Google) | ข้อความธรรมดา | ข้อความธรรมดา หรือ ข้อมูลที่ยังไม่ถูกเข้ารหัส (ในทางเทคนิคมักนิยมเรียกทับศัพท์ว่า เพลนเท็กซ์) |
 
 **ตัวอย่างผลลัพท์ Claude
-images/Plaintext/Claude.png
+![รูปผลลัพท์Claude](images/Plaintext/Claude.png)
 
 **ตัวอย่างผลลัพท์ Gpt
 images/Plaintext/Gpt.png
