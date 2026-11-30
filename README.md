@@ -1,1 +1,1 @@
-https://TNNIIx48.gitgub.io/terms/plaintext
+https://TNNIIx48.github.io/terms/plaintext
